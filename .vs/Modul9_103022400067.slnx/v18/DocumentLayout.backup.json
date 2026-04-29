@@ -3,8 +3,28 @@
   "WorkspaceRootPath": "D:\\Modul9_103022400067\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D3928FE8-A213-47D7-91BD-2F7EBFA12B27}|Modul9_103022400067\\Modul9_103022400067.csproj|d:\\modul9_103022400067\\modul9_103022400067\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D3928FE8-A213-47D7-91BD-2F7EBFA12B27}|Modul9_103022400067\\Modul9_103022400067.csproj|solutionrelative:modul9_103022400067\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|d:\\modul9_103022400067\\modul9_103022400067\\banktransferconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|solutionrelative:modul9_103022400067\\banktransferconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|d:\\modul9_103022400067\\modul9_103022400067\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|solutionrelative:modul9_103022400067\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|d:\\modul9_103022400067\\modul9_103022400067\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|solutionrelative:modul9_103022400067\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|d:\\modul9_103022400067\\modul9_103022400067\\transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|solutionrelative:modul9_103022400067\\transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|d:\\modul9_103022400067\\modul9_103022400067\\confirmation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|solutionrelative:modul9_103022400067\\confirmation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|d:\\modul9_103022400067\\modul9_103022400067\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{AAC785BE-7373-E289-E195-DFE5FF85FC1F}|Modul9_103022400067\\Modul9_103022400067.csproj|solutionrelative:modul9_103022400067\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,17 +34,82 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Confirmation.cs",
+              "DocumentMoniker": "D:\\Modul9_103022400067\\Modul9_103022400067\\Confirmation.cs",
+              "RelativeDocumentMoniker": "Modul9_103022400067\\Confirmation.cs",
+              "ToolTip": "D:\\Modul9_103022400067\\Modul9_103022400067\\Confirmation.cs",
+              "RelativeToolTip": "Modul9_103022400067\\Confirmation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T23:58:17.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Config.cs",
+              "DocumentMoniker": "D:\\Modul9_103022400067\\Modul9_103022400067\\Config.cs",
+              "RelativeDocumentMoniker": "Modul9_103022400067\\Config.cs",
+              "ToolTip": "D:\\Modul9_103022400067\\Modul9_103022400067\\Config.cs",
+              "RelativeToolTip": "Modul9_103022400067\\Config.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T23:58:02.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Transfer.cs",
+              "DocumentMoniker": "D:\\Modul9_103022400067\\Modul9_103022400067\\Transfer.cs",
+              "RelativeDocumentMoniker": "Modul9_103022400067\\Transfer.cs",
+              "ToolTip": "D:\\Modul9_103022400067\\Modul9_103022400067\\Transfer.cs",
+              "RelativeToolTip": "Modul9_103022400067\\Transfer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T23:57:32.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "BankTransferConfig.cs",
+              "DocumentMoniker": "D:\\Modul9_103022400067\\Modul9_103022400067\\BankTransferConfig.cs",
+              "RelativeDocumentMoniker": "Modul9_103022400067\\BankTransferConfig.cs",
+              "ToolTip": "D:\\Modul9_103022400067\\Modul9_103022400067\\BankTransferConfig.cs",
+              "RelativeToolTip": "Modul9_103022400067\\BankTransferConfig.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T23:53:37.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\Modul9_103022400067\\Modul9_103022400067\\.gitignore",
+              "RelativeDocumentMoniker": "Modul9_103022400067\\.gitignore",
+              "ToolTip": "D:\\Modul9_103022400067\\Modul9_103022400067\\.gitignore",
+              "RelativeToolTip": "Modul9_103022400067\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAF8SURBVDhPjVNLTgJBEG1lwpoFB3GNK9fieA48hD8iwT/ihwgSDAIHgAGXXsEV18CNzL/LquqZdsYM6kteXqcy3fWqpmpNRBgOhyABBEgpAFVKPIMUcYzUyOU\u002BXM/b2qtU3vkSfRjjZTCAMAw1A2LwzdFoBPP5HNqdzuL27n4juibWI\u002BUshBA1DIkhEx9iEorFotgslQqGYbxxAGFEqt1MxmPWJLbLZdZ\u002Bv89q5PMFPiTR6z2zdaxR0fXA0XTBcVywkb4fwHXjRteecIDNQ7UmExVYAdPcxYaqclN46na5WenMKjtlVnTYwcXlVYaDqImW9beD5N/TeGy32QHXm6hZ03ZgiSQHp2fnWQ4oBmJqWSqwAqZpZjt4aLXAD4J0VqyZsmoubfB8H2r1eoaD6NXZ9HcHO\u002BSA3f4AjifXl8rItOETM8ckB9WTWpYD9RdeZ1PWVWAHWXPQaDb59f/w8LiqHeh1pvGkCaP6qB8yXusoxmuNZ7XmII4O9vGuEF86osuDYRkpYQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-04-28T23:48:13.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Modul9_103022400067\\Modul9_103022400067\\Program.cs",
               "RelativeDocumentMoniker": "Modul9_103022400067\\Program.cs",
               "ToolTip": "D:\\Modul9_103022400067\\Modul9_103022400067\\Program.cs",
               "RelativeToolTip": "Modul9_103022400067\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-28T23:42:30.11Z",
               "EditorCaption": ""
